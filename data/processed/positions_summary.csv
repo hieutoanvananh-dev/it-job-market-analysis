@@ -1,0 +1,817 @@
+﻿title,job_count,salary_count,median_salary,avg_salary,p25_salary,p75_salary,share_pct
+IT Helpdesk,4,2,14750000.0,14750000.0,13375000.0,16125000.0,0.47
+Business Analyst,3,0,,,,,0.35
+"Cloud & DevOps Engineer (Azure, AWS)",3,0,,,,,0.35
+Project Manager,3,1,33500000.0,33500000.0,33500000.0,33500000.0,0.35
+Android Developer (Kotlin / Jetpack Compose),2,1,15000000.0,15000000.0,15000000.0,15000000.0,0.24
+Backend Engineer (Insurance Or Banking Domain),2,0,,,,,0.24
+C/C++ Software Developer – Telecom (All Levels),2,2,35000000.0,35000000.0,35000000.0,35000000.0,0.24
+"Chuyên viên Công nghệ & phát triển sản phẩm Cloud, Data Center và ANM",2,0,,,,,0.24
+Chuyên viên Hỗ trợ bán hàng (Kỹ thuật),2,0,,,,,0.24
+Chuyên viên quản lý dự án phần mềm,2,0,,,,,0.24
+Data Engineer,2,1,43750000.0,43750000.0,43750000.0,43750000.0,0.24
+Data Engineer (Big Data / Lakehouse),2,0,,,,,0.24
+DevOps Engineer,2,0,,,,,0.24
+Java Software Engineer,2,0,,,,,0.24
+Kỹ sư Presale giải pháp Công nghệ thông tin (khối Chính phủ),2,0,,,,,0.24
+Mobile Game QA,2,0,,,,,0.24
+Nhân Viên IT,2,1,13500000.0,13500000.0,13500000.0,13500000.0,0.24
+Nhân Viên IT Helpdesk,2,2,12750000.0,12750000.0,11375000.0,14125000.0,0.24
+Nhân Viên Kinh Doanh - Không Yêu Cầu Kinh Nghiệm - Lương Cứng 10 Triệu Đến 15 Triệu - Thanh Xuân Hà Nội,2,0,,,,,0.24
+Nhân Viên Lập Trình CNC,2,2,21000000.0,21000000.0,19000000.0,23000000.0,0.24
+Nhân Viên Tư Vấn Sale Online/ Chăm Sóc Khách Hàng (Game),2,2,9500000.0,9500000.0,9500000.0,9500000.0,0.24
+Nhân Viên Tư Vấn Triển Khai Phần Mềm Website (Business Analyst / Công Nghệ Thông Tin) _Hồ Chí Minh (Không Yêu Cầu Kinh Nghiệm),2,2,13500000.0,13500000.0,13500000.0,13500000.0,0.24
+Nhân Viên Tư Vấn Triển Khai Phần Mềm Website (Business Analyst/Công Nghệ Thông Tin)_Được Đào Tạo,2,2,13500000.0,13500000.0,13500000.0,13500000.0,0.24
+"Senior AI Expert (Machine Learning, Deep Learning, LLM)",2,0,,,,,0.24
+Senior IT Business Analyst,2,0,,,,,0.24
+Senior Verification Engineer/Verification Engineer,2,0,,,,,0.24
+Software Development Engineer in Test (SDET),2,0,,,,,0.24
+System Engineer (Data Center),2,0,,,,,0.24
+Tester,2,1,14000000.0,14000000.0,14000000.0,14000000.0,0.24
+Unity Game Developer (C#),2,0,,,,,0.24
+(Fresher/ Junior) Automation Test (QA QC),1,0,,,,,0.12
+"(Junior, Senior) FullStack Developer (Java, Go)",1,0,,,,,0.12
+"(Middle, Senior) FullStack Developer (Java, Go)",1,0,,,,,0.12
+(Middle/ Senior) LLM/AI Agentic Engineer,1,0,,,,,0.12
+"(VN291) Phát Triển App, System Nội Bộ Doanh Nghiệp (VB.Net/Visual Studio/C#)",1,1,24150000.0,24150000.0,24150000.0,24150000.0,0.12
+.Net Developer (1-2 Năm Kinh Nghiệm),1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+"02 Mid-Senior QC / Tester (QA QC, Automation Test)",1,0,,,,,0.12
+2D Animator (Game),1,0,,,,,0.12
+"3 Chuyên viên kiểm thử phần mềm (Tester, Agile, Scrum)",1,0,,,,,0.12
+6 Business Analyst,1,0,,,,,0.12
+ADAS Embedded Software Developer (Joining Bonus),1,0,,,,,0.12
+AI DEVELOPER – JUNIOR/MIDDLE,1,0,,,,,0.12
+AI Developer (AI Builder / Vibe coder),1,1,37500000.0,37500000.0,37500000.0,37500000.0,0.12
+AI Engineer,1,1,28750000.0,28750000.0,28750000.0,28750000.0,0.12
+AI Engineer (LLM / Prompt & Fine-tuning),1,0,,,,,0.12
+"AI Engineer (LLM, Python, Docker, API, RAG)",1,0,,,,,0.12
+"AI Engineer (RPA, LLM, ML, API)",1,0,,,,,0.12
+"AI Engineer - Chuyên Viên Triển Khai & Vận Hành AI Agent (Python, N8n, LLM API)",1,0,,,,,0.12
+AI Engineer Leader,1,1,112500000.0,112500000.0,112500000.0,112500000.0,0.12
+AI Expert (Computer Vision/NLP/LLM),1,0,,,,,0.12
+AI Machine Learning Engineer,1,1,43750000.0,43750000.0,43750000.0,43750000.0,0.12
+AI QUANTITATIVE RESEARCHER INTERN (On-site),1,1,5500000.0,5500000.0,5500000.0,5500000.0,0.12
+AI Quality Engineer,1,0,,,,,0.12
+AI Quantitative Researcher Intern,1,0,,,,,0.12
+AI Researcher / Research Engineer – Agentic AI (Junior / Senior) - [Remote / Physically],1,0,,,,,0.12
+AI Software Engineer (Python/Go/C/C++ & AI Agents),1,1,35000000.0,35000000.0,35000000.0,35000000.0,0.12
+AI Solution Architect,1,1,112500000.0,112500000.0,112500000.0,112500000.0,0.12
+ASO/SEO For Mobile App (All Level ),1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+AVVC Events Engineer - Tech Lounge & AV (Hanoi),1,0,,,,,0.12
+"Agentic AI Engineer (LLM, Python)",1,0,,,,,0.12
+Agentic Engineer (Python/Go/C/C++ Backend & AI Agents),1,1,35000000.0,35000000.0,35000000.0,35000000.0,0.12
+Agentic Fullstack - Kỹ Sư Phát Triển,1,0,,,,,0.12
+"Analytics Engineer (Data Engineer, Data Analyst)",1,0,,,,,0.12
+Android Developer (Lương Upto 20 Triệu) Đi Làm Ngay,1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+Android Developer Onsite Bank,1,1,22500000.0,22500000.0,22500000.0,22500000.0,0.12
+Angular Developer (Middle),1,0,,,,,0.12
+"Application Security (AppSec, Python, Security, DevOps)",1,0,,,,,0.12
+"Assistant Manager Cloud Engineer (Azure, English)",1,0,,,,,0.12
+Associate Quality Engineer (Automation),1,0,,,,,0.12
+"Automation Engineer (Python, Bash shell, Git)",1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+"Automation QA QC Test Lead/Manager (SDET, AI)",1,0,,,,,0.12
+"Automotive Diagnostic Software Engineer (CAN, UDS) - Sign-On Bonus Onboard 3 Tháng Tới",1,0,,,,,0.12
+Automotive Embedded Software Engineer (ASAP),1,0,,,,,0.12
+"Automotive Software Engineer (C++, AUTOSAR, Android) - Sign-On Bonus Onboard 3 Tháng Tới",1,0,,,,,0.12
+Azure Cloud Engineer,1,0,,,,,0.12
+"Back End Developer (Java, MySQL, Spring)",1,0,,,,,0.12
+Back-end Developer (trên 3 năm kinh nghiệm),1,0,,,,,0.12
+Backend .NET Developer (Microservices/API),1,0,,,,,0.12
+Backend Developer,1,1,16250000.0,16250000.0,16250000.0,16250000.0,0.12
+Backend Developer (Golang),1,1,19000000.0,19000000.0,19000000.0,19000000.0,0.12
+Backend Developer (Java),1,0,,,,,0.12
+Backend Developer (Java) - Upto 24M - Ưu Tiên Onboard Sớm,1,1,21000000.0,21000000.0,21000000.0,21000000.0,0.12
+"Backend Developer (Java, Spring Boot, PostgreSQL)",1,0,,,,,0.12
+Backend Developer (Odoo/PHP) - VIC,1,1,33750000.0,33750000.0,33750000.0,33750000.0,0.12
+Backend Engineer (Kotlin/Java/Spring) - nCaptcha/Clip,1,0,,,,,0.12
+"Backend Engineer (Python, SQL, English)",1,1,43750000.0,43750000.0,43750000.0,43750000.0,0.12
+BrSE/ Senior BrSE (tiếng Nhật N2),1,1,40000000.0,40000000.0,40000000.0,40000000.0,0.12
+"Bridge Engineer (English, Chinese)",1,1,46250000.0,46250000.0,46250000.0,46250000.0,0.12
+Bridge Software Engineer (N2 JLPT),1,0,,,,,0.12
+Bridge System Engineer (Japanese N1/N2),1,1,66250000.0,66250000.0,66250000.0,66250000.0,0.12
+Bridge System Engineer (Japanese N2),1,0,,,,,0.12
+Business Analyst (2+ Năm Kinh Nghiệm) - Upto 35 Triệu,1,0,,,,,0.12
+Business Analyst (BA),1,0,,,,,0.12
+Business Analyst (BA) - Lương Thưởng Hấp Dẫn,1,0,,,,,0.12
+Business Analyst (BA) - SBSI - 3K087,1,0,,,,,0.12
+"Business Analyst (BA) Lương 13 - 25 Triệu, Đi Làm Luôn",1,1,19000000.0,19000000.0,19000000.0,19000000.0,0.12
+"Business Analyst (Bank, Finance)",1,0,,,,,0.12
+Business Analyst (Banking/ Finance),1,0,,,,,0.12
+Business Analyst (ERP/Accounting),1,0,,,,,0.12
+Business Analyst (English/Japanese),1,0,,,,,0.12
+Business Analyst (GOV - Hà Nội/Điện Biên),1,0,,,,,0.12
+"Business Analyst (Marketplace) [Hà Nội] - Thu Nhập Cạnh Trang, Từ 1 Năm Kinh Nghiệm",1,0,,,,,0.12
+Business Analyst (Part-Time) - Dự Án Xây Dựng App Quản Lý Vận Hành Nội Bộ Cho Công Ty Vận Tải Container,1,0,,,,,0.12
+Business Analyst (Phân Tích Nghiệp Vụ),1,0,,,,,0.12
+"Business Analyst (Product, GIS, Telco, AI Camera)",1,0,,,,,0.12
+Business Analyst - Chuyên Viên Phân Tích Nghiệp Vụ (Junior / Middle),1,1,19000000.0,19000000.0,19000000.0,19000000.0,0.12
+Business Analyst - Junior+ Level (Full-Time),1,1,14500000.0,14500000.0,14500000.0,14500000.0,0.12
+Business Analyst - YC 3 Năm KN - Ưu Tiên CCBA,1,1,42500000.0,42500000.0,42500000.0,42500000.0,0.12
+Business Analyst HCM (Urgent),1,0,,,,,0.12
+Business Analyst Kiêm Tester,1,0,,,,,0.12
+Business Analyst Odoo– Phân Tích Nghiệp Vụ ( Lương Upto 30M + Lương Tháng 13) Tại Hà Nội,1,0,,,,,0.12
+Business Analyst Tiếng Nhật (BA/PM) - REMOTE,1,0,,,,,0.12
+Business Analyst/ Project Manager (BA/PM) - Tiếng Nhật,1,1,32500000.0,32500000.0,32500000.0,32500000.0,0.12
+"Business Analyst/Phân Tích Nghiệp Vụ (BA) - Upto 25tr++ - 2 Năm Kinh Nghiệm - Cầu Diễn, Hà Nội",1,0,,,,,0.12
+Business Development (IT Industry),1,1,27500000.0,27500000.0,27500000.0,27500000.0,0.12
+Business Development Executive (IT Partnership),1,0,,,,,0.12
+Business Development Intern,1,1,5000000.0,5000000.0,5000000.0,5000000.0,0.12
+Business Project Associate (China Market Preferred),1,0,,,,,0.12
+C# Developer,1,1,24000000.0,24000000.0,24000000.0,24000000.0,0.12
+CHUYÊN VIÊN CAO CẤP QUẢN LÝ DỰ ÁN PHÒNG QUẢN TRỊ DỰ ÁN - KHỐI CÔNG NGHỆ THÔNG TIN,1,0,,,,,0.12
+CHUYÊN VIÊN QUẢN TRỊ MẠNG - PHÒNG KỸ THUẬT HẠ TẦNG - KHỐI CÔNG NGHỆ THÔNG TIN,1,0,,,,,0.12
+CV/CVCC Backend Software,1,0,,,,,0.12
+CV/CVCC Quality Control (Manual/Automation Tester),1,0,,,,,0.12
+CVCC Vận hành Cơ sở dữ liệu (DBA/Databse/Oracle/Linux),1,0,,,,,0.12
+Chief Enterprise Architect (CEA),1,0,,,,,0.12
+Chief Information Security Officer,1,0,,,,,0.12
+Chuyên Gia Kiểm Thử & Đánh Giá An Ninh (Pentest) - Hà Nội,1,0,,,,,0.12
+Chuyên Gia Kiểm Thử Giải Pháp/ Solution Testing Specialist - Hà Nội - TA150,1,0,,,,,0.12
+Chuyên Gia Phần Mềm Ứng Dụng,1,0,,,,,0.12
+Chuyên Gia xây dựng mô hình phát hiện gian lận,1,0,,,,,0.12
+"Chuyên Gia, An Ninh Thông Tin Ứng Dụng - Upto 2000$",1,1,35000000.0,35000000.0,35000000.0,35000000.0,0.12
+Chuyên Gia/Chuyên Viên Triển Khai Và Vận Hành WMS,1,0,,,,,0.12
+Chuyên Viên Business Analyst Từ 2 Năm Kinh Nghiệm,1,0,,,,,0.12
+Chuyên Viên Cao Cấp Sản Phẩm Mobile App,1,1,40000000.0,40000000.0,40000000.0,40000000.0,0.12
+Chuyên Viên Cao Cấp Vận Hành An Toàn An Ninh Thông Tin - Hà Nội,1,0,,,,,0.12
+Chuyên Viên Dữ Liệu (Data Analyst – SQL/Python) - Từ 2 Năm Kinh Nghiệm,1,1,16500000.0,16500000.0,16500000.0,16500000.0,0.12
+Chuyên Viên Hồ Sơ Thầu Dự Án,1,0,,,,,0.12
+Chuyên Viên Hỗ Trợ Công Nghệ Thông Tin,1,1,12500000.0,12500000.0,12500000.0,12500000.0,0.12
+Chuyên Viên IT Helpdesk,1,1,14000000.0,14000000.0,14000000.0,14000000.0,0.12
+Chuyên Viên IT Hệ Thống Và Mạng,1,1,17500000.0,17500000.0,17500000.0,17500000.0,0.12
+Chuyên Viên Kinh Doanh,1,0,,,,,0.12
+Chuyên Viên Kinh Doanh An Ninh Mạng,1,0,,,,,0.12
+Chuyên Viên Kinh Doanh Dự Án B2B (IT/Telecom),1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+Chuyên Viên Kiểm Thử Dữ Liệu - Data Tester,1,1,34500000.0,34500000.0,34500000.0,34500000.0,0.12
+Chuyên Viên Kiểm Thử Phần Mềm,1,1,12500000.0,12500000.0,12500000.0,12500000.0,0.12
+Chuyên Viên Kiểm Thử Phần Mềm (Tester) - 2 Năm Kinh Nghiệm - Thu Nhập Upto 25M - Tại Hà Nội,1,0,,,,,0.12
+Chuyên Viên Kiểm Thử Phần Mềm Banking,1,1,16000000.0,16000000.0,16000000.0,16000000.0,0.12
+Chuyên Viên Kiểm Thử Xâm Nhập - Pentester,1,0,,,,,0.12
+Chuyên Viên Kiểm Tra Chất Lượng Phần Mềm - Tester,1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+Chuyên Viên Lập Trình (DevOps Engineer),1,0,,,,,0.12
+Chuyên Viên Lập Trình AI,1,1,50000000.0,50000000.0,50000000.0,50000000.0,0.12
+Chuyên Viên Lập Trình Máy CNC,1,1,17000000.0,17000000.0,17000000.0,17000000.0,0.12
+Chuyên Viên Phát Triển Phần Mềm Java,1,1,40000000.0,40000000.0,40000000.0,40000000.0,0.12
+Chuyên Viên Phân Tích Nghiệp Vụ - Business Analyst - Upto 30tr,1,1,30000000.0,30000000.0,30000000.0,30000000.0,0.12
+Chuyên Viên Phân Tích Nghiệp Vụ Banking,1,1,25000000.0,25000000.0,25000000.0,25000000.0,0.12
+"Chuyên Viên Phân Tích Nghiệp Vụ F&B (Business Analyst), Ưu Tiên Ứng Viên Có Kinh Nghiệm Ngành F&B",1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+Chuyên Viên Quản Trị Hệ Thống (System Admin),1,0,,,,,0.12
+"Chuyên Viên Quản Trị Hệ Thống, Hỗ Trợ Kỹ Thuật, An Ninh Mạng",1,0,,,,,0.12
+Chuyên Viên Quản Trị Mạng,1,1,19000000.0,19000000.0,19000000.0,19000000.0,0.12
+Chuyên Viên Triển Khai Hệ Thống Mes,1,0,,,,,0.12
+Chuyên Viên Triển Khai Và Vận Hành Hệ Thống SAP,1,0,,,,,0.12
+Chuyên Viên Tư Vấn Và Triển Khai Phần Mềm - Từ 5 Năm Kinh Nghiệm - Lương Up To 40 Triệu - Tại Hồ Chí Minh Và Hà Nội,1,1,34000000.0,34000000.0,34000000.0,34000000.0,0.12
+Chuyên Viên Đấu Thầu Dự Án (Công Nghệ Thông Tin),1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+Chuyên Viên/Nhân Viên ERP (Kỹ Thuật),1,0,,,,,0.12
+Chuyên gia Vận hành Hạ tầng CNTT,1,1,75000000.0,75000000.0,75000000.0,75000000.0,0.12
+Chuyên viên An ninh thông tin – Chính sách và tuân thủ,1,1,37500000.0,37500000.0,37500000.0,37500000.0,0.12
+Chuyên viên Cao Cấp Quản Lý Dự Án,1,0,,,,,0.12
+Chuyên viên Cao cấp QA,1,0,,,,,0.12
+Chuyên viên Hỗ trợ Tích hợp Dịch vụ - Khối Ngân hàng Số (2026TD457689),1,0,,,,,0.12
+"Chuyên viên Kinh doanh Cloud, An ninh mạng",1,0,,,,,0.12
+Chuyên viên Phân tích Nghiệp vụ (ERP / Accounting),1,1,15500000.0,15500000.0,15500000.0,15500000.0,0.12
+Chuyên viên Phân tích nghiệp vụ,1,0,,,,,0.12
+Chuyên viên Phân tích nghiệp vụ (BA),1,1,18500000.0,18500000.0,18500000.0,18500000.0,0.12
+Chuyên viên cao cấp Kiểm thử,1,0,,,,,0.12
+Chuyên viên cao cấp Quản lý dữ liệu (Master Data),1,0,,,,,0.12
+Chuyên viên cao cấp an ninh mạng,1,0,,,,,0.12
+Chuyên viên cao cấp phát triển sản phẩm/giải pháp CNTT,1,0,,,,,0.12
+Chuyên viên dữ liệu (Data engineer,1,1,31250000.0,31250000.0,31250000.0,31250000.0,0.12
+Chuyên viên lập trình Back-end (Java),1,0,,,,,0.12
+Chuyên viên phân tích nghiệp vụ phần mềm,1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+Chuyên viên triển khai dự án,1,0,,,,,0.12
+Chuyên viên vận hành hệ thống xử lý tín hiệu kỹ thuật truyền hình,1,0,,,,,0.12
+Chuyên viên đảm bảo chất lượng (QA/QC),1,0,,,,,0.12
+Chuyên viên Ứng dụng Microsoft 365 & Copilot,1,0,,,,,0.12
+Chăm Sóc Khách Hàng - Mảng IT (Tiếng Nhật N1/N2 - Không Yêu Cầu Kinh Nghiệm),1,0,,,,,0.12
+Chủ Quản IT,1,0,,,,,0.12
+Cloud Architect (AWS/Azure/GCP),1,1,27500000.0,27500000.0,27500000.0,27500000.0,0.12
+Cloud Engineer (Focus: Security Patching & Remediation),1,0,,,,,0.12
+Cloud FinOps Analyst (FinOps Lifecycle/ Infra/ Cost),1,0,,,,,0.12
+Cloud Operations Engineer,1,0,,,,,0.12
+"Cloud Solution Architect (AWS/Azure) (Senior, Middle)",1,0,,,,,0.12
+Cobol Developer (English speaking),1,0,,,,,0.12
+Consultant (Salesforce),1,0,,,,,0.12
+"Core System Operations (IT Support, SQL) – SBSI – 4G061",1,0,,,,,0.12
+"Core Trading System Specialist (Oracle, SQL, Power BI)",1,0,,,,,0.12
+Customer Support Engineer,1,0,,,,,0.12
+Cyber Security Engineer (AppSec/PenTest),1,0,,,,,0.12
+Cyber Security Engineer / Nhân Viên Kiểm Thử Xâm Nhập ( Mid-Senior ) – Đi Làm Ngay,1,0,,,,,0.12
+Cố Vấn Phần Mềm ERP Biết Tiếng Hoa| Làm Việc Tại TP.HCM,1,0,,,,,0.12
+Data Analyst (Commercial),1,0,,,,,0.12
+"Data Analyst (SQL, PowerBI, Looker)",1,0,,,,,0.12
+"Data Analyst (SQL, Python, R, PowerBI)",1,0,,,,,0.12
+Data Analyst (User Growth & Ecom),1,0,,,,,0.12
+Data Business Analyst (Credit Rating),1,0,,,,,0.12
+Data Business Analyst – ID12287,1,0,,,,,0.12
+"Data Engineer (Python, SQL) - SBSI - 3I159",1,0,,,,,0.12
+Data Engineer (Quận 9),1,0,,,,,0.12
+"Data Engineer at DATATYK CO., LTD",1,0,,,,,0.12
+Data Engineer/ Senior Data Engineer,1,0,,,,,0.12
+"Data Governance (SQL, Data Quality, Data Privacy)",1,0,,,,,0.12
+Data Governance Expert,1,1,75000000.0,75000000.0,75000000.0,75000000.0,0.12
+Data Science Intern (On-site),1,0,,,,,0.12
+"Data Scientist (ML, AWS, Azure, Cloud)",1,0,,,,,0.12
+"Data Scientist (Python, SQL, Azure)",1,1,47500000.0,47500000.0,47500000.0,47500000.0,0.12
+Data Scientist - AGI Project,1,0,,,,,0.12
+Data Services Specialist,1,0,,,,,0.12
+"Data Steward (SQL, BI, Data Quality, Data Analysis)",1,0,,,,,0.12
+Data Team Leader,1,0,,,,,0.12
+Database Administrator,1,0,,,,,0.12
+"Database Administrator (English, MS SQL, Oracle)",1,0,,,,,0.12
+"Database Engineer (Oracle, Linux, SQL)",1,0,,,,,0.12
+Delivery Coordinator ( PM ),1,1,37500000.0,37500000.0,37500000.0,37500000.0,0.12
+Delivery Manager (DM),1,1,50000000.0,50000000.0,50000000.0,50000000.0,0.12
+Deputy SAP Manager (seasonal 8 months),1,0,,,,,0.12
+"Dev Lead (Java Full-Stack) - Từ 5 Năm Kinh Nghiệm - Thử Việc 100% Lương - Upto 45 Triệu - Đống Đa, Hà Nội",1,1,40000000.0,40000000.0,40000000.0,40000000.0,0.12
+DevOps Engineer (Linux/AWS),1,0,,,,,0.12
+DevOps Engineer (Mid/Senior),1,0,,,,,0.12
+DevOps Engineer - Khối Công nghệ Thông tin,1,0,,,,,0.12
+DevOps Engineer - Khối Công nghệ thông tin (2025TD945),1,0,,,,,0.12
+DevSecOps Engineer,1,1,47500000.0,47500000.0,47500000.0,47500000.0,0.12
+"DevSecOps Engineer (Terraform, Docker, Kubernetes)",1,0,,,,,0.12
+DevSecOps Engineer - Khối Công nghệ Thông tin,1,0,,,,,0.12
+DevSecOps Engineer - Khối Công nghệ thông tin (2025TD946),1,0,,,,,0.12
+"DevSecOps Expert (Kubernetes, AWS, Terraform)",1,1,68750000.0,68750000.0,68750000.0,68750000.0,0.12
+Developer (Lập Trình Viên PM Quản Lý Bệnh Viện),1,1,14500000.0,14500000.0,14500000.0,14500000.0,0.12
+Developer Relations Engineer,1,0,,,,,0.12
+Developer Relations Engineer | AI Coding Tools,1,0,,,,,0.12
+Digital Marketing- User Acquisition (UA) Marketing – [Mobile App/Game] - Lương Upto 30 Triệu++,1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+Director of Digital Transformation & Information System,1,0,,,,,0.12
+Dynamics 365 Functional Consultant (Business Analyst),1,1,18750000.0,18750000.0,18750000.0,18750000.0,0.12
+ERP PMO Consultant,1,0,,,,,0.12
+Embedded Engineer (Kỹ Sư Nhúng),1,0,,,,,0.12
+Embedded Firmware Leader,1,0,,,,,0.12
+Embedded Software Engineer,1,0,,,,,0.12
+Engineering Manager,1,0,,,,,0.12
+Engineering Manager (Banking/Fintech),1,0,,,,,0.12
+"Engineering Manager – Cloud Platform (CI/CD, English)",1,0,,,,,0.12
+"Engineering Team Lead (Java, AI-native)",1,0,,,,,0.12
+Enterprise Architect/Solution Architect,1,0,,,,,0.12
+Enterprise Security Architect,1,0,,,,,0.12
+Expert Platform/DevOps Engineer – ID12290,1,0,,,,,0.12
+"Expert, IT Business Analysis (Banking)",1,0,,,,,0.12
+"Expert, Software Engineering (Java Technical Lead)",1,0,,,,,0.12
+"Expert/Senior/Middle Software Engineer (Java, Spring boot, PostgreSQL)",1,0,,,,,0.12
+"Fabric Data Engineer (ETL/ELT, PySpark, Python, Azure)",1,0,,,,,0.12
+Field Service Engineer - Kỹ sư dịch vụ (On-site) ngành Điện tử/Cơ điện tử/Cơ khí/Viễn thông/Công nghệ tự động,1,0,,,,,0.12
+"FinOps and Entitlements Manager (AWS, Azure)",1,0,,,,,0.12
+"FinTech Frontend Dev (JavaScript, React)",1,1,56250000.0,56250000.0,56250000.0,56250000.0,0.12
+Financial Trader / IT Operations,1,1,9000000.0,9000000.0,9000000.0,9000000.0,0.12
+Flutter Engineer (Backend-Aware),1,0,,,,,0.12
+Fresher Software Engineer Tại Nhật (N3),1,0,,,,,0.12
+Fresher/Junior PHP Developer,1,0,,,,,0.12
+Full Stack Developer (.Net),1,0,,,,,0.12
+Full Stack Developer (Java/Go),1,0,,,,,0.12
+Full Stack Developer (Javascript/Typescript) - Từ 2 Năm Kinh Nghiệm,1,0,,,,,0.12
+Full Stack Developer (Python/Reactjs),1,0,,,,,0.12
+Full Stack Developer - Upto 30M,1,0,,,,,0.12
+Full Stack Developer Junior - UPTO 30M,1,0,,,,,0.12
+Full stack Developer (Python + Flutter/ReactJS),1,0,,,,,0.12
+"Full-Stack Developer (Java, Next.Js)",1,0,,,,,0.12
+Fullstack DEV (JavaSpring/Angular)_từ 2YoE_Upto30M,1,1,21000000.0,21000000.0,21000000.0,21000000.0,0.12
+Fullstack Dev - AI products (Python),1,0,,,,,0.12
+Fullstack Developer,1,1,17500000.0,17500000.0,17500000.0,17500000.0,0.12
+"Fullstack Developer (.NET, C#)",1,0,,,,,0.12
+Fullstack Developer (C#),1,0,,,,,0.12
+Fullstack Developer (Java + Angular) - VIC,1,1,33750000.0,33750000.0,33750000.0,33750000.0,0.12
+"Fullstack Developer (Java, Golang, Python)",1,0,,,,,0.12
+"Fullstack Developer (Java, VueJS, PostgreSQL, SQL)",1,0,,,,,0.12
+Fullstack Developer (NodeJS/PHP/Go) – E-Commerce,1,0,,,,,0.12
+Fullstack Engineer (AI Product Builder),1,1,42500000.0,42500000.0,42500000.0,42500000.0,0.12
+"Fullstack Engineer (NodeJS, ReactJS, Javascript )",1,0,,,,,0.12
+Fullstack/Dotnet,1,1,24000000.0,24000000.0,24000000.0,24000000.0,0.12
+Functional Consultant – ORIS Business Suite,1,0,,,,,0.12
+"Game Developer - Thành Thạo Tiếng Anh - Từ 2 Năm Kinh Nghiệm - Tại Thảo Điền, HCM",1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+"Game Tester - Thành Thạo Tiếng Anh - Từ 1 Năm Kinh Nghiệm - Tại Thảo Điền, HCM",1,1,30000000.0,30000000.0,30000000.0,30000000.0,0.12
+Giám Sát IT,1,1,17500000.0,17500000.0,17500000.0,17500000.0,0.12
+Giảng Viên An Toàn Thông Tin,1,0,,,,,0.12
+GẤP Kỹ Sư Phát Triển Web & Quản Trị Hệ Thống (React/Node.Js) - Thu Nhập 25- 40 Triệu Tại Hà Nội,1,1,32500000.0,32500000.0,32500000.0,32500000.0,0.12
+GẤP Nhân Viên Kinh Doanh Phát Triển Dự Án / Sales Dự Án AV/IT/ELV | Lương Cứng 12–15 Triệu + Thưởng Dự Án,1,0,,,,,0.12
+"GẤP Nhân Viên Kinh Doanh Phân Phối/ Sales / Tư Vấn Bán Hàng - Linh Kiện Camera, Thu Nhập Hấp Dẫn, Tại Hồ Chí Minh",1,0,,,,,0.12
+GẤP Nhân Viên Tư Vấn Công Nghệ Thông Tin Thu Nhập 15-20Tr - Quận 12,1,1,17500000.0,17500000.0,17500000.0,17500000.0,0.12
+HO - Data Governance Specialist,1,0,,,,,0.12
+HOT GẤP Nhân Viên Kiểm Thử (Tester) - Thu Nhập 12 - 20M - Tại Hà Nội,1,1,16000000.0,16000000.0,16000000.0,16000000.0,0.12
+HOT SAP Fiori Developer,1,0,,,,,0.12
+HOT Software Tester (Manual QA) - Lương Upto 20M,1,1,17500000.0,17500000.0,17500000.0,17500000.0,0.12
+Hardware Expert (Signal & Power Integrity (SI/PI),1,0,,,,,0.12
+Hardware Technical Lead - Joining Bonus 1 month salary,1,0,,,,,0.12
+Head Of Information Security,1,0,,,,,0.12
+Head of Data (Data Engineer/AI/ML),1,0,,,,,0.12
+"Head of IT (IT Governance, ERP & Cybersecurity)",1,0,,,,,0.12
+Head of Information Security (Cybersecurity/SIEM),1,0,,,,,0.12
+"ICT Cybersecurity Officer (SIEM, Firewall, Linux)",1,0,,,,,0.12
+"IOS Developer Onsite Bank, 2 Năm Kinh Nghiệm",1,1,30000000.0,30000000.0,30000000.0,30000000.0,0.12
+IT - Cloud Platform Engineering Lead (AWS),1,0,,,,,0.12
+IT - Enterprise Architect (TOGAF),1,0,,,,,0.12
+"IT AI & Hệ Thống Vận Hành - Lương Từ 15 - 25 Triệu + Thưởng (Làm Việc Tại Đại Mỗ, Hà Nội)",1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+IT Account Manager (Tiếng Hàn),1,0,,,,,0.12
+IT Business Analyst (Banking/Finance),1,0,,,,,0.12
+"IT Business Analyst (English, API, Agile, AI)",1,0,,,,,0.12
+IT Business Analyst - Chuyên viên phân tích nghiệp vụ,1,0,,,,,0.12
+IT Business Analyst / QA Specialist (Biết tiếng Hàn),1,0,,,,,0.12
+IT Comtor (Korean Speaker)-Urgent,1,0,,,,,0.12
+IT Comtor (Tiếng Hàn),1,0,,,,,0.12
+IT Comtor Leader Tiếng Nhật,1,0,,,,,0.12
+IT Comtor/ Pre BrSE - Lương Cứng Upto 30 Triệu - Hà Nội,1,1,22500000.0,22500000.0,22500000.0,22500000.0,0.12
+IT Developer (.NET/C#) – MES/ERP/AI & Robot,1,0,,,,,0.12
+IT Domain Solutions Partner (for Fund Administration),1,0,,,,,0.12
+IT Generalist (Fresher) – District 1,1,1,11250000.0,11250000.0,11250000.0,11250000.0,0.12
+IT Helpdesk Intern,1,0,,,,,0.12
+IT Helpdesk/ Support Engineer (10M–13M Gross),1,1,11500000.0,11500000.0,11500000.0,11500000.0,0.12
+IT Helpdesk/IT Support,1,0,,,,,0.12
+IT Infrastructure Engineer (Mid/Senior),1,1,20875000.0,20875000.0,20875000.0,20875000.0,0.12
+IT Infrastructure Engineer (Physical Security),1,0,,,,,0.12
+IT Infrastructure Lead _Regional Retail Expansion,1,0,,,,,0.12
+IT Internal Audit Manager (English Fluently),1,0,,,,,0.12
+IT Japanese Communicator - JLPT N2 | IT Comtor QA (CHỈ NHẬN CV TIẾNG NHẬT),1,0,,,,,0.12
+IT Officer,1,0,,,,,0.12
+IT Process Quality Assurance (PQA),1,0,,,,,0.12
+IT Procurement/ IT Service Management - TA180,1,0,,,,,0.12
+IT Project Manager (PM) - Nhận Việc Ngay Tại HCM,1,0,,,,,0.12
+IT Sales Executive – SaaS Solution - Chuyên Viên Kinh Doanh Giải Pháp ERP (HCM/HN),1,1,30000000.0,30000000.0,30000000.0,30000000.0,0.12
+IT Senior Staff,1,0,,,,,0.12
+IT Solution Engineer (Japanese Speaking / Pre-Sales),1,0,,,,,0.12
+IT Specialist (Chinese Speaking),1,0,,,,,0.12
+IT Supervisor (English Fluent),1,0,,,,,0.12
+IT Supervisor/ Giám sát IT – Resort/Khách sạn,1,0,,,,,0.12
+IT Support,1,1,13000000.0,13000000.0,13000000.0,13000000.0,0.12
+IT Support (IT Helpdesk),1,1,10000000.0,10000000.0,10000000.0,10000000.0,0.12
+IT Systems Administrator,1,0,,,,,0.12
+IT Warehouse & Supply Chain,1,0,,,,,0.12
+Information Security Service Delivery,1,0,,,,,0.12
+Intern AI - ERP - Software Developer,1,0,,,,,0.12
+IoT Security Researcher- Up to 100M,1,1,85000000.0,85000000.0,85000000.0,85000000.0,0.12
+Java Backend Developer,1,0,,,,,0.12
+"Java Backend Developer (Srping, SQL) - SBSI - 3K089",1,0,,,,,0.12
+Java Backend Teamlead - DES,1,0,,,,,0.12
+Java Developer (Middle/Senior),1,0,,,,,0.12
+"Java Developer (SpringBoot, Oracle, Kafka, PostgreSQL)",1,0,,,,,0.12
+"Junior Business Analyst (Từ 1 Năm Kinh Nghiệm, Offer 12-18tr/Tháng)",1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+"Junior Business Analyst (Từ 2 Năm Kinh Nghiệm, Offer 12-18tr/Tháng)",1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+Junior C/C++ Developer (Qt Framework),1,1,17500000.0,17500000.0,17500000.0,17500000.0,0.12
+Junior FullStack Native AI Engineer,1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+"Junior Fullstack Developer (TypeScript, Node.js, API)",1,0,,,,,0.12
+Junior Game Designer,1,0,,,,,0.12
+Junior MarTech Solutions Consultant,1,0,,,,,0.12
+Junior Project Manager - Japanese & English (Contract),1,0,,,,,0.12
+Junior QA Tester (Manual Testing) Upto 16M,1,0,,,,,0.12
+Junior/Middle Bridge Engineer (Salesforce) | Up to 55M,1,1,50000000.0,50000000.0,50000000.0,50000000.0,0.12
+"Junior/Middle/Senior IT Business Analyst (LOS, CRM System)",1,0,,,,,0.12
+KOREAN IT INTERPRETER,1,0,,,,,0.12
+Kiến trúc sư giải pháp CNTT,1,0,,,,,0.12
+Kỹ Sư Backend & Vận Hành (Go / DevOps),1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+Kỹ Sư CAD/CAM,1,0,,,,,0.12
+Kỹ Sư Dữ Liệu (Data Engineer),1,0,,,,,0.12
+Kỹ Sư Hạ Tầng GPU/AI,1,1,27500000.0,27500000.0,27500000.0,27500000.0,0.12
+Kỹ Sư Hệ Thống - Proxmox,1,0,,,,,0.12
+"Kỹ Sư Kỹ Thuật Cơ Khí (Fresher, Không Kinh Nghiệm)",1,1,15500000.0,15500000.0,15500000.0,15500000.0,0.12
+Kỹ Sư Lập Trình - Thiết Kế Điện,1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+Kỹ Sư Lập Trình CNC,1,0,,,,,0.12
+Kỹ Sư Lập Trình CNC Chuyên Fusion 360 (Thu Nhập UpTo 28Tr/ Tháng - Nghỉ T7 -CN),1,1,23000000.0,23000000.0,23000000.0,23000000.0,0.12
+"Kỹ Sư Lập Trình IoT/Embedded (C/C++, Python)",1,0,,,,,0.12
+Kỹ Sư Lập Trình PLC Máy Tự Động - Hà Nội,1,0,,,,,0.12
+Kỹ Sư Lập Trình Và Vận Hành CNC,1,1,26000000.0,26000000.0,26000000.0,26000000.0,0.12
+Kỹ Sư PLC,1,0,,,,,0.12
+Kỹ Sư Phát Triển Phần Mềm,1,0,,,,,0.12
+Kỹ Sư Phát Triển Phần Mềm Java,1,0,,,,,0.12
+"Kỹ Sư Phát Triển Phần Mềm Nhúng Matlab Simulink – Bình Thạnh, HCM (VN292)",1,1,30500000.0,30500000.0,30500000.0,30500000.0,0.12
+Kỹ Sư Phát Triển Và Vận Hành DevOps,1,0,,,,,0.12
+Kỹ Sư Thiết Kế Giao Thức Truyền Thông,1,1,21000000.0,21000000.0,21000000.0,21000000.0,0.12
+"Kỹ Sư Thiết Kế Tủ Điện, Lập Trình PLC",1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+Kỹ Sư Thiết Kế Điện - Lập Trình Máy,1,1,10000000.0,10000000.0,10000000.0,10000000.0,0.12
+Kỹ Sư Tự Động Hoá - Lập Trình PLC/HMI,1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+Kỹ Sư Tự Động Hóa,1,0,,,,,0.12
+Kỹ Sư Vận Hành (Devops Engineer),1,0,,,,,0.12
+Kỹ Sư Điện Tử – Nhúng (Embedded Engineer),1,0,,,,,0.12
+Kỹ Thuật IT | Thu Nhập Lên Đến 20 Triệu | Tại TPHCM,1,1,17000000.0,17000000.0,17000000.0,17000000.0,0.12
+Kỹ Thuật Triển Khai Dự Án Điện Nhẹ AV/IT/ELV (Senior) | Mức Lương 12 - 15 Triệu++,1,1,13500000.0,13500000.0,13500000.0,13500000.0,0.12
+"Kỹ Thuật Viên IT (Máy Tính, Mạng, Camera)",1,1,12500000.0,12500000.0,12500000.0,12500000.0,0.12
+Kỹ Thuật Viên Lập Trình Gia Công Cơ Khí (Mastercam – Phòng Kỹ Thuật),1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+Kỹ Thuật Viên Lập Trình Vận Hành Máy Phay CNC (Biết Mastercam /Gia Công Cơ Khí - Hàng Lẻ),1,1,16000000.0,16000000.0,16000000.0,16000000.0,0.12
+Kỹ Thuật Viên Test Loa Thành Phẩm - Có Ít Nhất 02 Năm Kinh Nghiệm,1,1,13500000.0,13500000.0,13500000.0,13500000.0,0.12
+Kỹ Thuật Viên Vận Hành Máy Tiện CNC,1,1,12500000.0,12500000.0,12500000.0,12500000.0,0.12
+Kỹ sư An toàn Thông tin,1,1,35000000.0,35000000.0,35000000.0,35000000.0,0.12
+Kỹ sư OCS,1,1,35000000.0,35000000.0,35000000.0,35000000.0,0.12
+Kỹ sư Quản lý Chất lượng Phần mềm,1,1,11500000.0,11500000.0,11500000.0,11500000.0,0.12
+Kỹ sư Vận hành và Phát triển Hệ thống,1,1,35000000.0,35000000.0,35000000.0,35000000.0,0.12
+Kỹ sư cầu nối (BrSE) - Đà Nẵng,1,0,,,,,0.12
+Kỹ sư dữ liệu (Data Engineer),1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+Kỹ sư lập trình Backend (Java),1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+Kỹ sư phân tích nghiệp vụ (Business Analyst) - VIC,1,1,37500000.0,37500000.0,37500000.0,37500000.0,0.12
+Lead Business Analyst,1,0,,,,,0.12
+Lead Data Engineer (Azure / AWS / GCP),1,0,,,,,0.12
+Lead IT Business Analyst - FTE,1,0,,,,,0.12
+Lead Java Engineer,1,0,,,,,0.12
+Lead Penetration Tester (Pentester),1,1,112500000.0,112500000.0,112500000.0,112500000.0,0.12
+Lập Trình Java,1,0,,,,,0.12
+Lập Trình Viên (.NET),1,0,,,,,0.12
+"Lập Trình Viên (.Net, DotNet, C#, VB.Net)",1,1,22500000.0,22500000.0,22500000.0,22500000.0,0.12
+Lập Trình Viên .Net,1,1,12500000.0,12500000.0,12500000.0,12500000.0,0.12
+Lập Trình Viên Backend & AI - Dự Án Data-AI,1,1,35000000.0,35000000.0,35000000.0,35000000.0,0.12
+Lập Trình Viên Backend / Web Developer (NodeJS / AI-Integration) - Lương Từ 10 - 20 Triệu/Thág,1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+"Lập Trình Viên Fullstack [Hà Nội] - Thu Nhập Cạnh Tranh, Từ 3 Năm Kinh Nghiệm",1,0,,,,,0.12
+Lập Trình Viên Fullstack-Từ 3 Năm KN - Onsite Bank,1,0,,,,,0.12
+"Lập Trình Viên Mobile (Global AI Edtech App, Thu Nhập 25-40M/Tháng)",1,1,32500000.0,32500000.0,32500000.0,32500000.0,0.12
+Lập Trình Viên Python,1,0,,,,,0.12
+Lập Trình Web Sử Dụng Visual Studio C# Asp.Net,1,0,,,,,0.12
+"MB Trainee - AI Engineer (Fresher, Intern)",1,0,,,,,0.12
+MIDDLE FRONTEND DEVELOPER – Canvas LMS | Thu Nhập 25M++,1,1,25000000.0,25000000.0,25000000.0,25000000.0,0.12
+"Managed Service Leader (Project Manager, Cloud)",1,0,,,,,0.12
+Manager Cybersecurity Engineer,1,1,75000000.0,75000000.0,75000000.0,75000000.0,0.12
+Manual Test (QA),1,0,,,,,0.12
+Manual Tester (Senior-Lead) - LOS Domain - TA180,1,0,,,,,0.12
+Manual Tester / Nhân Viên Kiểm Thử Phần Mềm,1,1,11500000.0,11500000.0,11500000.0,11500000.0,0.12
+Manual Tester Lead,1,0,,,,,0.12
+Manual Tester [Onsite Bank] - Từ 2yoe - Up To 21M,1,0,,,,,0.12
+Marketing Leader (IT Outsource),1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+"Mid - Senior Software Engineer (Java, Python, TypeScrip",1,0,,,,,0.12
+Mid / Senior Business Analyst (ERP/ Odoo),1,1,22500000.0,22500000.0,22500000.0,22500000.0,0.12
+Mid Product Manager (Project Manager/ Product Strategy),1,1,23750000.0,23750000.0,23750000.0,23750000.0,0.12
+Mid-Senior Full-Stack Engineer (Ruby on Rails),1,0,,,,,0.12
+"Mid/Senior .NET Dev (ERP Kế toán, bán hàng, khuyến mãi)",1,1,31250000.0,31250000.0,31250000.0,31250000.0,0.12
+Mid/Senior Business Analyst,1,0,,,,,0.12
+Mid/Senior Software Development Engineer,1,0,,,,,0.12
+Mid/Senior Software Quality Engineer,1,0,,,,,0.12
+"Mid/Sr Back End Developer (Java/Kotlin, Rust, Go)",1,1,50000000.0,50000000.0,50000000.0,50000000.0,0.12
+Mid/Sr Java Developer (English Required) - Up to 3200$,1,1,58750000.0,58750000.0,58750000.0,58750000.0,0.12
+"Mid/Sr Java Engineer (SpringBoot, Microservices)- BONUS",1,0,,,,,0.12
+"Middle AI Engineer (LLM, RAG, ML, Python, PyTorch)",1,0,,,,,0.12
+Middle Backend Developer (NodeJS/Golang),1,0,,,,,0.12
+Middle Bridge Engineer | Up to 40M,1,0,,,,,0.12
+Middle Business Analyst,1,0,,,,,0.12
+Middle Business Analyst– Full-Time – Đi Làm Ngay (22M -35M),1,1,28500000.0,28500000.0,28500000.0,28500000.0,0.12
+Middle Fullstack Engineer (Open Senior),1,0,,,,,0.12
+Middle Manual Tester (Mobile App/Web IAP/IAA),1,0,,,,,0.12
+"Middle Python AI Cloud Engineer (Azure , PostgreSQL)",1,0,,,,,0.12
+"Middle QC Engineer (2+ Năm Kinh Nghiệm, Manual Testing, Web App, Database)",1,0,,,,,0.12
+"Middle to Senior Data Analyst (SaaS, US product)",1,1,68750000.0,68750000.0,68750000.0,68750000.0,0.12
+Middle/Senior Backend Engineer (Java),1,0,,,,,0.12
+Middle/Senior Backend Engineer (Python),1,1,28750000.0,28750000.0,28750000.0,28750000.0,0.12
+"Middle/Senior Cloud Engineer (DevOps, Kubernetes)",1,0,,,,,0.12
+"Middle/Senior Developer (NodeJS, ReactJS, AI)",1,1,35000000.0,35000000.0,35000000.0,35000000.0,0.12
+"Middle/Senior Fullstack Developer (AI, Java, Python)",1,0,,,,,0.12
+Mobile App Executive Officer,1,0,,,,,0.12
+Mobile App Tester,1,0,,,,,0.12
+Mobile Security Researcher - Up to 100M,1,1,85000000.0,85000000.0,85000000.0,85000000.0,0.12
+Mobile Tester - TA189 - ID7434,1,0,,,,,0.12
+NHÂN VIÊN IT,1,0,,,,,0.12
+NHÂN VIÊN TRIỂN KHAI BẢO TRÌ PHẦN MỀM,1,1,6500000.0,6500000.0,6500000.0,6500000.0,0.12
+NetSuite ERP Administrator,1,0,,,,,0.12
+Network & System Administrator (Lead),1,1,27500000.0,27500000.0,27500000.0,27500000.0,0.12
+Network Engineer,1,0,,,,,0.12
+Network Security (24/7 Team),1,0,,,,,0.12
+Nhân Viên Công Nghệ Thông Tin,1,0,,,,,0.12
+Nhân Viên Cố Vấn Phần Mềm ERP Biết Tiếng Trung| Lương 18 Triệu | Làm Việc Tại Bắc Ninh,1,0,,,,,0.12
+Nhân Viên Developer – Hàng Len (Knitwear),1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+Nhân Viên Frontend Developer,1,1,13500000.0,13500000.0,13500000.0,13500000.0,0.12
+Nhân Viên Hành Chính: Gán Nhãn Dữ Liệu Hình Anh AI - Không Yêu Cầu Kinh Nghiệm,1,1,8400000.0,8400000.0,8400000.0,8400000.0,0.12
+"Nhân Viên Hỗ Trợ Trước Bán Hàng (Pre-Sale) - Không Yêu Cầu Kinh Nghiệm, Chấp Nhận Fresher - Quận 7 (Đi Làm Ngay)",1,1,10500000.0,10500000.0,10500000.0,10500000.0,0.12
+Nhân Viên IT (Monitoring Operator),1,0,,,,,0.12
+"Nhân Viên IT Phần Cứng [Hải Phòng] - Mức Lương Upto 17 Triệu, Từ 2 Năm Kinh Nghiệm",1,1,13500000.0,13500000.0,13500000.0,13500000.0,0.12
+Nhân Viên IT Support,1,1,13500000.0,13500000.0,13500000.0,13500000.0,0.12
+Nhân Viên IT Support / IT Helpdesk Onsite - Hưng Yên,1,1,11000000.0,11000000.0,11000000.0,11000000.0,0.12
+Nhân Viên Kinh Doanh B2B/Sale CNTT/ Sale Phần Mềm - Lương Cứng 10 - 16 Triệu - Nghỉ T7,1,0,,,,,0.12
+Nhân Viên Kinh Doanh Giải Pháp Công Nghệ Thông Tin (IT),1,0,,,,,0.12
+Nhân Viên Kinh Doanh Giải Pháp Nhà Máy KCN,1,1,30000000.0,30000000.0,30000000.0,30000000.0,0.12
+Nhân Viên Kinh Doanh Phát Triển Dự Án / Sales B2B / Sales Dự Án AV/IT/ELV (Lương Cứng 12-15 Triệu++),1,0,,,,,0.12
+Nhân Viên Kinh Doanh/Sale Giải Pháp Phần Mềm ( Từ 2 Năm Kinh Nghiệm ),1,1,16000000.0,16000000.0,16000000.0,16000000.0,0.12
+Nhân Viên Kiểm Thử Phần Mềm,1,0,,,,,0.12
+Nhân Viên Kiểm Thử Phần Mềm (Manual Tester),1,0,,,,,0.12
+Nhân Viên Kiểm Thử Phần Mềm (Tester),1,1,10000000.0,10000000.0,10000000.0,10000000.0,0.12
+Nhân Viên Kiểm Thử Xâm Nhập Bảo Mật (Pentest),1,0,,,,,0.12
+Nhân Viên Kỹ Thuật (Chủ Yếu Phần Cứng) (Nam) - Thu Nhập Hấp Dẫn - 6 Tháng Kinh Nghiệm - Hà Nội (Đống Đa),1,0,,,,,0.12
+Nhân Viên Kỹ Thuật CNTT,1,0,,,,,0.12
+"Nhân Viên Kỹ Thuật Dự Án (CCTV, IT) - Lương Từ 15 Triệu, Tại Hà Nội",1,1,15500000.0,15500000.0,15500000.0,15500000.0,0.12
+Nhân Viên Kỹ Thuật Lắp Đặt Sửa Chữa Camera - Mạng Tại Hồ Chí Minh,1,1,11500000.0,11500000.0,11500000.0,11500000.0,0.12
+Nhân Viên Kỹ Thuật Vận Hành Tổng Đài,1,1,12500000.0,12500000.0,12500000.0,12500000.0,0.12
+"Nhân Viên Lập Trình & Vận Hành Máy CNC (Phay, Tiện, Cắt Dây, Vẽ 2D) - Thu Nhập Upto 18 Triệu [Kcn Thuận Thành, Bắc Ninh]",1,1,13500000.0,13500000.0,13500000.0,13500000.0,0.12
+Nhân Viên Lập Trình Fullstack (PHP/Python) - Làm Việc Tại Q4 HCM,1,0,,,,,0.12
+Nhân Viên Lập Trình Máy CNC,1,0,,,,,0.12
+"Nhân Viên Lập Trình Phay Tiện CNC - Từ 1 Năm Kinh Nghiệm - Đông Anh, Hà Nội",1,1,15000000.0,15000000.0,15000000.0,15000000.0,0.12
+Nhân Viên Phát Triển Backend Java - Lương Upto 25M,1,1,21500000.0,21500000.0,21500000.0,21500000.0,0.12
+Nhân Viên Phát Triển Phần Mềm (Full Stack Developer),1,1,32500000.0,32500000.0,32500000.0,32500000.0,0.12
+Nhân Viên Phân Tích Nghiệp Vụ,1,1,11500000.0,11500000.0,11500000.0,11500000.0,0.12
+Nhân Viên Phân Tích Nghiệp Vụ - BA,1,0,,,,,0.12
+Nhân Viên Phân Tích Nghiệp Vụ - Lương Up To 25M,1,1,21500000.0,21500000.0,21500000.0,21500000.0,0.12
+Nhân Viên Phân Tích Nghiệp Vụ Bảo Hiểm,1,1,32500000.0,32500000.0,32500000.0,32500000.0,0.12
+Nhân Viên Phòng R&D,1,1,14000000.0,14000000.0,14000000.0,14000000.0,0.12
+Nhân Viên Phần Mềm|Software Engineer - Từ 1 Năm Kinh Nghiệm - Tại Quận 12 (HCM),1,0,,,,,0.12
+Nhân Viên R&D - Sản Phẩm Viễn Thông (VAS/TELCO/IT) / Thu Nhập Từ 15-25 Triệu / Nghỉ T7 CN,1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+Nhân Viên Triển Khai Hạ Tầng CNTT,1,0,,,,,0.12
+Nhân Viên Trực Vận Hành Hệ Thống,1,1,14000000.0,14000000.0,14000000.0,14000000.0,0.12
+Nhân Viên Tư Vấn Công Nghệ Thông Tin Thu Nhập 15-20Tr - Quận 12,1,1,17500000.0,17500000.0,17500000.0,17500000.0,0.12
+Nhân Viên Tư Vấn Marketing Phần Mềm,1,1,16500000.0,16500000.0,16500000.0,16500000.0,0.12
+Nhân Viên Tư Vấn Sale Online/ Chăm Sóc Khách Hàng (Game) - Thu Nhập Hấp Dẫn,1,1,9500000.0,9500000.0,9500000.0,9500000.0,0.12
+Nhân Viên Tự Động Hóa,1,0,,,,,0.12
+Nhân Viên Vận Hành Máy Phay CNC/Cơ Khí- Setup Giỏi Đào Tạo Lên Lập Trình,1,1,14000000.0,14000000.0,14000000.0,14000000.0,0.12
+Nhân viên Kiểm thử phần mềm (Tester),1,0,,,,,0.12
+Nổi bật Backend Developer (NodeJs/TypeScript) - AI Agent,1,0,,,,,0.12
+Nổi bật Business Analyst (2+ Năm Kinh Nghiệm) - Upto 35 Triệu,1,0,,,,,0.12
+Nổi bật Business Analyst – CRM/ERP,1,0,,,,,0.12
+Nổi bật Chuyên Viên Phân Tích Bảo Mật (SOC Analyst),1,1,17500000.0,17500000.0,17500000.0,17500000.0,0.12
+Nổi bật Chuyên Viên Phân Tích Nghiệp Vụ (BA) - Thu Nhập Hấp Dẫn,1,0,,,,,0.12
+"Nổi bật Fullstack Developer (C#, .NET, Vuejs) - Lương Upto 40 Triệu/Tháng",1,0,,,,,0.12
+Nổi bật IT Fullstack Developer,1,0,,,,,0.12
+Nổi bật IT Project Manager ( Mảng ERP/ CRM) - Thu Nhập Lên Đến 30M,1,1,27500000.0,27500000.0,27500000.0,27500000.0,0.12
+Nổi bật IT Specialist (Infrastructure And Network Focus) HN,1,1,30000000.0,30000000.0,30000000.0,30000000.0,0.12
+Nổi bật SAP ABAP Cloud/ RAP Technical Consultant,1,0,,,,,0.12
+Nổi bật SAP CO Consultant,1,0,,,,,0.12
+Nổi bật Senior Fullstack Java Developer (Good At English),1,0,,,,,0.12
+"Nổi bật Senior Python Developer (FastAPI) – Up To 50M | 100% Lương Thử Việc | Nghỉ T7, CN",1,1,40000000.0,40000000.0,40000000.0,40000000.0,0.12
+Nổi bật Software Tester (Manual) Thu Nhập 15 - 20 Triệu/Tháng,1,1,17500000.0,17500000.0,17500000.0,17500000.0,0.12
+Nổi bật UA Marketing – Mobile App & Game Startup |Fresher Đến Junior (Có Kinh Nghiệm Digital Marketing )Lương 20-25M,1,1,22500000.0,22500000.0,22500000.0,22500000.0,0.12
+Odoo ERP Project Coordinator,1,1,21250000.0,21250000.0,21250000.0,21250000.0,0.12
+Oracle EBS Consultant (Finance),1,0,,,,,0.12
+PLM Systems Manager,1,0,,,,,0.12
+PM - Quản Lý Dự Án Công Nghệ Thông Tin (Min 30M/Tháng),1,0,,,,,0.12
+PRODUCT MANAGER – IT/CYBERSECURITY VENDOR MANAGEMENT,1,0,,,,,0.12
+PROJECT MANAGER,1,1,30000000.0,30000000.0,30000000.0,30000000.0,0.12
+Penetration Tester/ Pentester,1,0,,,,,0.12
+Phiên Dịch Tiếng Hàn (Kinh Nghiệm Ngành IT),1,0,,,,,0.12
+Phiên Dịch Tiếng Hàn - Ngành IT,1,0,,,,,0.12
+Phân Tích Yêu Cầu Người Dùng/Nghiệp Vụ (BA),1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+"Phó Phòng Kỹ Thuật Sản Xuất - Busbar - Tại Hồng Bàng, Hải Phòng",1,0,,,,,0.12
+"Platform Reliability Engineer (DevOps, Kubernetes, SRE)",1,0,,,,,0.12
+Playable Ads Developer,1,1,17500000.0,17500000.0,17500000.0,17500000.0,0.12
+Playable Ads Developer (Unity & Cocos),1,0,,,,,0.12
+Pre-sale Engineer – HCM,1,0,,,,,0.12
+Principal Android Native Engineer (Kotlin),1,0,,,,,0.12
+Principal Engineer – Backbase Platform,1,0,,,,,0.12
+Principal Frontend Engineer (ReactJS/ VueJS),1,0,,,,,0.12
+Principal Java/Kotlin Engineer (Banking/SaaS),1,0,,,,,0.12
+Principal Java/Kotlin Engineer (Spring Security & Auth),1,0,,,,,0.12
+Principal PHP Software Engineer,1,0,,,,,0.12
+"Principal PHP Software Engineer (Fullstack, SaaS)",1,1,42500000.0,42500000.0,42500000.0,42500000.0,0.12
+Principal Software Engineer (Node.js/TypeScript),1,0,,,,,0.12
+Principal iOS Native Engineer (Swift),1,0,,,,,0.12
+Product Business Analyst,1,1,31250000.0,31250000.0,31250000.0,31250000.0,0.12
+Product Engineer (Fresher & Junior),1,1,18750000.0,18750000.0,18750000.0,18750000.0,0.12
+"Product Engineer (Insurtech SaaS, Golang, AI)",1,1,40000000.0,40000000.0,40000000.0,40000000.0,0.12
+Product Executive / Business Analyst (Phần Mềm Kế Toán - Thuế),1,0,,,,,0.12
+Product Manager,1,0,,,,,0.12
+Product Owner (Mid-level),1,0,,,,,0.12
+Product Owner (Middle/Senior Level),1,1,50000000.0,50000000.0,50000000.0,50000000.0,0.12
+Product Owner (Mobile App),1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+Product Owner (Mobile App) - (Từ 6th KN) - Upto 25M,1,1,18500000.0,18500000.0,18500000.0,18500000.0,0.12
+"Product Owner (Signing Bonus, OCR/AI)",1,0,,,,,0.12
+Product Owner - Khối Ngân hàng Số (2026TD457549),1,0,,,,,0.12
+"Program Manager (Fintech, Payments and Digital Banking)",1,0,,,,,0.12
+Project Assistant – Trợ Lý Dự Án,1,0,,,,,0.12
+Project Coordinator (Supply Chain Operations),1,0,,,,,0.12
+Project Leader/ BrSE (Japanese N2+),1,0,,,,,0.12
+Project Management (Hospitality Domain Experience),1,0,,,,,0.12
+Project Management Assistant (Fresher PM - ENG Fluent),1,0,,,,,0.12
+Project Management Office (PMO) Specialist - Service Delivery & Operations,1,0,,,,,0.12
+Project Manager (Domain Bank/Fintech),1,1,30000000.0,30000000.0,30000000.0,30000000.0,0.12
+Project Manager (ENG Fluent),1,0,,,,,0.12
+"Project Manager (Java, Chinese, English, MySQL, SQL)",1,1,32500000.0,32500000.0,32500000.0,32500000.0,0.12
+Project Manager (MEDIA PLATFORM),1,0,,,,,0.12
+Project Manager (PMO),1,1,62500000.0,62500000.0,62500000.0,62500000.0,0.12
+Project Manager/Project Coordinator (Hạ Tầng CNTT),1,0,,,,,0.12
+"Python Tech Lead – AI / LLM, Cloud, Database, ERP",1,0,,,,,0.12
+QA Automation (Mid/Senior),1,0,,,,,0.12
+QA Automation Engineer (MLOps/ AI),1,0,,,,,0.12
+QA Engineer (Pre-Deployment Codebase Testing),1,0,,,,,0.12
+QA Game Tester,1,0,,,,,0.12
+QA Game Tester (Junior Level),1,1,12500000.0,12500000.0,12500000.0,12500000.0,0.12
+"QA Lead (Automation Test, Java, Python, SQL, JMeter)",1,0,,,,,0.12
+QA/QC Engineer (Manual Testing – LMS),1,0,,,,,0.12
+QA/Tester Lead Mảng Data,1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+QC Manager (QA QC/Python/Automation Test) Up to 55m,1,1,47500000.0,47500000.0,47500000.0,47500000.0,0.12
+"Quality Control Specialist (QC/Tester, Jira, Postman)",1,0,,,,,0.12
+Quality Engineering (Senior Manager/Senior Expert),1,0,,,,,0.12
+Quality engineer/Tester (Manual + auto)- Upto 28M net,1,1,23750000.0,23750000.0,23750000.0,23750000.0,0.12
+Quản Lý Dự Án Hạ Tầng Facilities - PM,1,0,,,,,0.12
+Quản Lý Kinh Doanh - Ngành Hàng IT (Quận 1 Cũ),1,1,22500000.0,22500000.0,22500000.0,22500000.0,0.12
+Quản Trị Viên Máy Chủ,1,0,,,,,0.12
+Quản Trị Và Vận Hành Hệ Thống - Misa Amis,1,1,11000000.0,11000000.0,11000000.0,11000000.0,0.12
+RF Hardware Design Engineer/ Kỹ Sư Thiết Kế Phần Cứng RF (RF Front-End VHF/UHF),1,0,,,,,0.12
+"Remote - Product Owner (Management, Ownership, Agile)",1,1,60000000.0,60000000.0,60000000.0,60000000.0,0.12
+Remote Data Engineer - AI Data Platform Japan (Python),1,1,43750000.0,43750000.0,43750000.0,43750000.0,0.12
+Remote Senior DevOps Engineer,1,0,,,,,0.12
+Robotics Engineer (ROS 2/Computer Vision/Sensor Fusion),1,0,,,,,0.12
+SAP ABAP Cloud/ RAP Technical Consultant,1,0,,,,,0.12
+SAP Fiori Developer,1,0,,,,,0.12
+SAP Public Cloud Developer (BTP / Integration Suite),1,0,,,,,0.12
+SAP SD Consultant,1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+"SDET, Sr Automation Engineer",1,0,,,,,0.12
+SENIOR TESTER (QC Lead),1,1,36250000.0,36250000.0,36250000.0,36250000.0,0.12
+SOC System Operations Engineer/MSSP Operations Engineer,1,0,,,,,0.12
+SOFTWARE LEAD – GIẢI PHÁP KHO THÔNG MINH,1,0,,,,,0.12
+Salesforce Developer - Không Yêu Cầu Ngoại Ngữ - Thu Nhập Up To 30M Gross- Hồ Chí Minh,1,1,27500000.0,27500000.0,27500000.0,27500000.0,0.12
+Scrum Master (Japanese Speaking),1,0,,,,,0.12
+SecOps Engineer (Kubernetes/Linux/IAM/ZTNA/DevSecOps),1,0,,,,,0.12
+Security & Compliance Officer,1,0,,,,,0.12
+Security Architect,1,0,,,,,0.12
+Senior .NET Developer (C# | ASP.NET Core | Fintech/Banking/Payment) Lương Hấp Dẫn,1,0,,,,,0.12
+"Senior .NET Developer (English, Lending)",1,0,,,,,0.12
+Senior AI Engineer (Computer Vision/NLP/LLM),1,1,49000000.0,49000000.0,49000000.0,49000000.0,0.12
+Senior Application Operations Engineer (SysOps),1,0,,,,,0.12
+"Senior Application Security Engineer (OWASP, CI/CD)",1,0,,,,,0.12
+Senior Back-end Engineer (Golang/Java/Scala),1,0,,,,,0.12
+Senior Backend Develop ( Java ),1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+"Senior Backend Developer (Golang, Java, NodeJS)",1,0,,,,,0.12
+"Senior Backend Developer (Java, Spring, SQL)",1,0,,,,,0.12
+Senior Backend Developer (Python) – Ưu Tiên Kinh Nghiệm Data Crawling,1,0,,,,,0.12
+"Senior Backend Engineer (Java, Spring Boot)",1,0,,,,,0.12
+Senior Business Analyst,1,1,26000000.0,26000000.0,26000000.0,26000000.0,0.12
+Senior Business Analyst (English),1,0,,,,,0.12
+Senior Business Analyst (OEM Integrations),1,0,,,,,0.12
+"Senior C++ Developer (C++11, Algorithms, Linux)",1,0,,,,,0.12
+Senior Cloud DevOps Engineer,1,0,,,,,0.12
+Senior Cloud Engineer (Google Cloud Platform),1,1,56250000.0,56250000.0,56250000.0,56250000.0,0.12
+Senior Cloud Engineer (Private Cloud – OpenStack),1,0,,,,,0.12
+Senior Cloud Platform Engineer,1,0,,,,,0.12
+Senior Cybersecurity Engineer (Risk Management),1,0,,,,,0.12
+Senior Data Analyst,1,0,,,,,0.12
+Senior Data Engineer (CRM),1,0,,,,,0.12
+"Senior Data Engineer (ETL/ELT, Azure / AWS / GCP)",1,0,,,,,0.12
+Senior Data Scientist,1,0,,,,,0.12
+Senior Data Scientist - GSM Platform,1,0,,,,,0.12
+Senior Data Scientist – VoiceAI,1,0,,,,,0.12
+Senior Data Services Consultant,1,0,,,,,0.12
+"Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",1,0,,,,,0.12
+Senior DevOps Engineer,1,0,,,,,0.12
+Senior DevOps Engineer (Fluent in English),1,0,,,,,0.12
+Senior Frontend Developer (ReactJS/ NextJS/ TypeScript),1,1,31250000.0,31250000.0,31250000.0,31250000.0,0.12
+"Senior Frontend Engineer (Banking, English)",1,1,71250000.0,71250000.0,71250000.0,71250000.0,0.12
+Senior Frontend – Từ 4 Năm Kinh Nghiệm,1,0,,,,,0.12
+Senior Full Stack Developer (.NET/AI-Native) - Từ 5 Năm Kinh Nghiệm - Tại Hồ Chí Minh,1,0,,,,,0.12
+Senior Full-Stack Engineer,1,0,,,,,0.12
+Senior Fullstack Developer (Hà Nội) - Yêu Cầu Từ 3 Năm Kinh Nghiệm Trở Lên,1,0,,,,,0.12
+Senior Fullstack Developer (Java / Vue),1,0,,,,,0.12
+Senior Fullstack Developer (React Js + .NET) - 3 Năm Kinh Nghiệm - Thu Nhập Hấp Dẫn Từ 35M - Tại Hà Nội,1,0,,,,,0.12
+Senior Fullstack Developer (ReactJS & NodeJS | Fintech/Banking/Payment),1,0,,,,,0.12
+"Senior Fullstack Engineer (PHP, NextJS)",1,0,,,,,0.12
+Senior Fullstack PHP Developer,1,0,,,,,0.12
+Senior Game Developer (Cocos2d-x/Cocos Creator),1,0,,,,,0.12
+Senior Game Tester,1,0,,,,,0.12
+Senior Golang Backend Engineer,1,1,50000000.0,50000000.0,50000000.0,50000000.0,0.12
+"Senior Golang Engineer (Backend, AWS, MySQL)",1,0,,,,,0.12
+Senior Hardware Electronic Engineer - Joining Bonus,1,0,,,,,0.12
+Senior IT Operations Engineer,1,0,,,,,0.12
+Senior IT Systems Engineer (Lab & Pharma),1,0,,,,,0.12
+Senior Manual QA/QC Testers (Playwright),1,0,,,,,0.12
+"Senior Node.Js Developer_Nghỉ T7,CN_Lương Upto 45 Triệu/Tháng",1,1,40000000.0,40000000.0,40000000.0,40000000.0,0.12
+Senior PCB Layout Engineer,1,0,,,,,0.12
+"Senior PHP Developer Fullstack (ReactJS, Laravel)",1,1,37500.0,37500.0,37500.0,37500.0,0.12
+Senior PHP/Drupal Developer,1,0,,,,,0.12
+"Senior Pentester (Red Team, Python, PowerShell, Tester)",1,0,,,,,0.12
+"Senior Platform Engineer (Linux, K8S, Git, CI/CD)",1,0,,,,,0.12
+Senior Product Manager (m/f/d) AI Products,1,1,42500000.0,42500000.0,42500000.0,42500000.0,0.12
+Senior Project Manager ( Game Industry ),1,0,,,,,0.12
+Senior Project Manager - Ecommerce (Sign On Bonus),1,0,,,,,0.12
+Senior QA Engineer,1,1,17500000.0,17500000.0,17500000.0,17500000.0,0.12
+"Senior QA Manager (QA/QC, Tester, English)",1,1,101250000.0,101250000.0,101250000.0,101250000.0,0.12
+Senior QC Engineer,1,0,,,,,0.12
+Senior Quality Engineer / Senior QA Engineer,1,0,,,,,0.12
+Senior SAP CO/PS Consultant – Project Monitoring & Closing,1,0,,,,,0.12
+Senior SAP PP Consultant,1,0,,,,,0.12
+Senior Software Developer (Java/Python),1,0,,,,,0.12
+"Senior Software Engineer (Java, AI-native)",1,0,,,,,0.12
+Senior System Administrator L3,1,0,,,,,0.12
+"Senior Tech Lead / Head Of Technology (Hands-On Lead: Backend, Cloud, AI Adoption) - Salary Up To $3,000 USD",1,0,,,,,0.12
+Senior Technical Engineer (Core System Operation),1,0,,,,,0.12
+"Senior Tester (QA QC, Manual Tester) - SBSI - 4G060",1,0,,,,,0.12
+Senior Tester (QC Leader / Tester Leader),1,0,,,,,0.12
+Senior Unity Developer (Puzzle Game),1,1,36000000.0,36000000.0,36000000.0,36000000.0,0.12
+"Senior VMware Engineer (Linux, Windows Server OS)",1,0,,,,,0.12
+Senior iOS Engineer (Fluent in English),1,0,,,,,0.12
+"Senior/ Lead PHP developer (Symfony, English)",1,0,,,,,0.12
+"Senior/Expert AI Engineer (ML, LLM, Agentic AI, RAG)",1,1,81250000.0,81250000.0,81250000.0,81250000.0,0.12
+Senior/Expert Database Administrator (Oracle),1,0,,,,,0.12
+Senior/Lead - Software Engineer,1,0,,,,,0.12
+Senior/Principal .NET Developer,1,0,,,,,0.12
+"Senior/Principal Ruby on Rails Developer (AWS, Backend)",1,0,,,,,0.12
+Senior| Mid UI UX Designer,1,0,,,,,0.12
+"Server Operation (System Admin, Linux, UNIX)",1,0,,,,,0.12
+ServiceNow IT Support Specialist,1,0,,,,,0.12
+ServiceNow ITSM Developer,1,0,,,,,0.12
+Shopify / Full-Stack Developer – E-Commerce & Automation,1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+Site Reliability Engineer II (2+ years - Good English),1,0,,,,,0.12
+"Software Architect (Cloud, Data Engineering)",1,0,,,,,0.12
+"Software Developer (.NET, Power BI, Microsoft Dynamics)",1,0,,,,,0.12
+"Software Developer (ASP.NET, C#, English)",1,0,,,,,0.12
+Software Developer (C++/Golang),1,1,19000000.0,19000000.0,19000000.0,19000000.0,0.12
+"Software Developer (Java, C#, .NET) - Japanese N3+",1,0,,,,,0.12
+Software Development Manager,1,0,,,,,0.12
+Software Engineer (Golang/Python/Java),1,0,,,,,0.12
+"Software Engineer Manager (C#, .Net ) - Onboard in 2027",1,0,,,,,0.12
+"Software Test Engineer (2 Năm Kinh Nghiệm Automotive, Embedded, AUTOSAR, CAN/UDS/CANoe)",1,0,,,,,0.12
+Software Tester,1,0,,,,,0.12
+Software Tester (Automation + Manual),1,0,,,,,0.12
+Software Tester (Fresher/ Junior) -> Lương 8-12 Triệu,1,1,10000000.0,10000000.0,10000000.0,10000000.0,0.12
+Solution Architect,1,0,,,,,0.12
+"Solution Architect (.NET, ReactJS, NodeJS, English)",1,0,,,,,0.12
+Solution Architect (Banking/Fintech),1,0,,,,,0.12
+"Solution Architect - AI Domain, Cloud, Kubernetes",1,1,68750000.0,68750000.0,68750000.0,68750000.0,0.12
+Solution Architect/ Technical Leader (Java),1,1,50000000.0,50000000.0,50000000.0,50000000.0,0.12
+Solution Consultant,1,0,,,,,0.12
+Solution Consultant - Tư Vấn Giải Pháp (Presales - B2B SaaS),1,1,14000000.0,14000000.0,14000000.0,14000000.0,0.12
+Solution Consulting Manager (FC Manager),1,0,,,,,0.12
+Solutions Architect,1,0,,,,,0.12
+"Staff Mobile Engineer (Android/iOS, Fluent in English)",1,0,,,,,0.12
+Staff Software Engineer (Golang),1,0,,,,,0.12
+System Admin (Nhân Viên Quản Trị Mạng Và Hạ Tầng Server),1,1,17000000.0,17000000.0,17000000.0,17000000.0,0.12
+System Administrator (GLPI & L2 Support),1,0,,,,,0.12
+System Administrator - Quản Trị Hệ Thống,1,0,,,,,0.12
+System Administrators L2,1,0,,,,,0.12
+System Designer - BrSE (Japanese speaking),1,1,57500000.0,57500000.0,57500000.0,57500000.0,0.12
+System Engineer (Embedded Automotive),1,0,,,,,0.12
+System Engineer (Server/Storage/SAN),1,0,,,,,0.12
+System Engineer / DevOps / IT Support,1,0,,,,,0.12
+System Integration Engineer (Linux/Security),1,0,,,,,0.12
+System Security Engineer (Senior),1,0,,,,,0.12
+TMO - Senior Solution Architect (Deliverable Owner),1,0,,,,,0.12
+TMO - Senior Solution Architect (Enterprise Platform),1,0,,,,,0.12
+TTS Math Curriculum Developer,1,1,3500000.0,3500000.0,3500000.0,3500000.0,0.12
+Talent Acquisition Executive (Từ 1 Năm KN) ( IT Domain),1,0,,,,,0.12
+Team Leader (Japanese N2+),1,1,46250000.0,46250000.0,46250000.0,46250000.0,0.12
+Technical Business Analyst,1,0,,,,,0.12
+Technical Business Analyst – Digital Lending,1,1,32500000.0,32500000.0,32500000.0,32500000.0,0.12
+Technical Lead,1,0,,,,,0.12
+Technical Lead (Java),1,1,112500000.0,112500000.0,112500000.0,112500000.0,0.12
+Technical Leader,1,0,,,,,0.12
+Technical Leader (Domain ITSM),1,0,,,,,0.12
+Technical Product Manager,1,0,,,,,0.12
+Technical Project Manager,1,1,51250000.0,51250000.0,51250000.0,51250000.0,0.12
+Technical Support (IT Background - English Fluent - Open For Fresher),1,1,26000000.0,26000000.0,26000000.0,26000000.0,0.12
+Technical Support (Night Shift),1,1,13500000.0,13500000.0,13500000.0,13500000.0,0.12
+"Tester (Manual/Automation) – Thu Nhập 18-24 Triệu | Thưởng Hè, Tết | Review Lương 2 Lần/Năm, Nghỉ T7 Và CN",1,1,21000000.0,21000000.0,21000000.0,21000000.0,0.12
+Tester [HN] - Từ 2 Năm Kinh Nghiệm - Thu Nhập Up To 19M - Nghỉ Thứ 7 & CN,1,1,17000000.0,17000000.0,17000000.0,17000000.0,0.12
+Tester(Automation&Manual),1,0,,,,,0.12
+Tester/ Quality Control (Domain Health Tech),1,1,16000000.0,16000000.0,16000000.0,16000000.0,0.12
+Testlead,1,1,35000000.0,35000000.0,35000000.0,35000000.0,0.12
+Thực Tập Business Analyst Tiếng Nhật (BA),1,0,,,,,0.12
+Thực Tập Sinh Business Analyst (BA),1,0,,,,,0.12
+Thực Tập Sinh CNTT (Fulltime - Có Lương),1,1,7000000.0,7000000.0,7000000.0,7000000.0,0.12
+Thực Tập Sinh CNTT Được Đào Tạo (Fulltime - Có Lương),1,1,14000000.0,14000000.0,14000000.0,14000000.0,0.12
+Thực Tập Sinh Công Nghệ Thông Tin_Fulltime_Đào Tạo,1,1,13500000.0,13500000.0,13500000.0,13500000.0,0.12
+Thực Tập Sinh Engineer Fullstack,1,0,,,,,0.12
+Thực Tập Sinh IT,1,0,,,,,0.12
+Thực Tập Sinh Kinh Doanh Mảng IT Biết Tiếng Anh,1,1,5000000.0,5000000.0,5000000.0,5000000.0,0.12
+Thực Tập Sinh Kiểm Thử Phần Mềm,1,0,,,,,0.12
+Thực Tập Sinh Kiểm Thử Phần Mềm (Tester / QA Intern),1,0,,,,,0.12
+Thực Tập Sinh Kỹ Thuật Phần Mềm Thu Nhập Up To 8tr,1,0,,,,,0.12
+Thực Tập Sinh Lập Trình Vi Điều Khiển,1,1,3750000.0,3750000.0,3750000.0,3750000.0,0.12
+Thực Tập Sinh Lập Trình Viên,1,1,4500000.0,4500000.0,4500000.0,4500000.0,0.12
+Thực Tập Sinh Phát Triển Phần Mềm,1,0,,,,,0.12
+Thực Tập Sinh Tester - Không Yêu Cầu Kinh Nghiệm - Có Lương Thực Tập Sinh,1,1,3000000.0,3000000.0,3000000.0,3000000.0,0.12
+Thực Tập Sinh Tester Thu Nhập Up To 8tr,1,0,,,,,0.12
+Thực Tập Sinh Tư Vấn Phần Mềm Fulltime,1,1,11000000.0,11000000.0,11000000.0,11000000.0,0.12
+"Tin mới Fullstack Developer (Java, VueJS, PostgreSQL, SQL)",1,0,,,,,0.12
+Tin mới Phó Chủ Quản IT | IT Deputy Manager | Tại Hải Phòng,1,0,,,,,0.12
+Tin mới System & Network Engineer - Thu Nhập Hấp Dẫn,1,0,,,,,0.12
+Tin mới User Acquisition (UA) Marketing (App Mobile),1,1,32500000.0,32500000.0,32500000.0,32500000.0,0.12
+"Tin mới Điều Phối Chương Trình Các Bộ Môn (Toán/KH Tự Nhiên/ KH Xã Hội/ Công Nghệ Thông Tin/ Công Dân Toàn Cầu/ Clise) - Up To $3,500",1,0,,,,,0.12
+Trưởng Nhóm Automation Tester,1,1,21500000.0,21500000.0,21500000.0,21500000.0,0.12
+Trưởng Nhóm Kiểm Thử Phần Mềm,1,0,,,,,0.12
+Trưởng Nhóm Kỹ Thuật Bảo Hành Topcare,1,1,22500000.0,22500000.0,22500000.0,22500000.0,0.12
+Trưởng Nhóm Lập Trình - Thu Nhập Upto 35M - 2 Năm Kinh Nghiệm Lead - Hà Nội,1,1,32500000.0,32500000.0,32500000.0,32500000.0,0.12
+Trưởng Nhóm Manual Tester,1,1,21500000.0,21500000.0,21500000.0,21500000.0,0.12
+Trưởng Nhóm Support Phần Mềm/Leader Support - Thu Nhập Upto 25M++ - 2 Năm Kinh Nghiệm Lead - Hà Nội,1,0,,,,,0.12
+"Trưởng Nhóm Tester - Lĩnh Vực CNTT, OTT",1,0,,,,,0.12
+Trưởng Nhóm Triển Khai Dự Án Phần Mềm - Thu Nhập Upto 35 Triệu - 2 Năm Kinh Nghiệm Lead - Hà Nội,1,1,30000000.0,30000000.0,30000000.0,30000000.0,0.12
+Trưởng Phòng Công Nghệ Thông Tin/ IT,1,0,,,,,0.12
+Trưởng Phòng Giải Pháp,1,0,,,,,0.12
+Tư Vấn Triển Khai Phần Mềm,1,0,,,,,0.12
+UA Marketing (Game/App Mobile),1,0,,,,,0.12
+UA Marketing Mobile APP - Lương Upto 20tr + Commission - Cầu Giấy,1,1,16000000.0,16000000.0,16000000.0,16000000.0,0.12
+UI/UX Designer,1,0,,,,,0.12
+UI/UX Designer - Mobile App- [HCM] - Thu Nhập Lên Đến 30 Triệu,1,1,22500000.0,22500000.0,22500000.0,22500000.0,0.12
+UNITY GAME DEVELOPER (6+ YEARS) – ORIENTATION TO Vr,1,1,37500000.0,37500000.0,37500000.0,37500000.0,0.12
+UX/UI Design Game,1,0,,,,,0.12
+"Unity Developer (Idle RPG) [Hà Nội] - Thu Nhập Cạnh Tranh, Hỗ Trợ Chi Phí Học Ngoại Ngữ, Cơ Hội Công Tác Tại Hàn Quốc",1,0,,,,,0.12
+"Unity Development Lead (C#, Game, OOP)",1,0,,,,,0.12
+Unity Game Developer,1,0,,,,,0.12
+Unity Game Developer Parttime,1,1,13000000.0,13000000.0,13000000.0,13000000.0,0.12
+Unreal Engine Artist Tại Hồ Chí Minh (Lương 10tr - 30tr) CV Tiếng Anh Và Portfolio File Video,1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+VAI - Chuyên viên Kiểm thử phần mềm,1,0,,,,,0.12
+Video Editor Mảng Mobile App,1,1,16500000.0,16500000.0,16500000.0,16500000.0,0.12
+Web Developer (Backend/Fullstack),1,0,,,,,0.12
+Web System Engineer | Cu Chi (Free Shuttle Bus),1,0,,,,,0.12
+Website Developer (Fresher),1,0,,,,,0.12
+[2026_KTUD]_Chuyên viên Kiểm thử ứng dụng,1,0,,,,,0.12
+"[All Level] BackEnd Engineer (Java, Springboot)",1,1,35000000.0,35000000.0,35000000.0,35000000.0,0.12
+[All level] AI Engineer (Computer Vision/NLP/LLM),1,1,35000000.0,35000000.0,35000000.0,35000000.0,0.12
+[Da Nang] Full-Stack Developer (ReactJS/ NodeJS),1,0,,,,,0.12
+[Da Nang] Product Owner,1,0,,,,,0.12
+[Da Nang] Technical Architect,1,0,,,,,0.12
+[Da Nang] UI/UX Designer,1,0,,,,,0.12
+[Danang] PMO/ Project Leader (Japanese N2),1,0,,,,,0.12
+"[Freelancer] BackEnd Developer (C#, .NET Core)",1,0,,,,,0.12
+[Freelancer] Front-End React Developer,1,0,,,,,0.12
+[HAN] Bridge Engineer (Japanese N2) | Up to 60M,1,0,,,,,0.12
+"[HCM] Middle/Senior AI Engineer (GenAI/LLM, English)",1,0,,,,,0.12
+[HCM] [Urgent] Middle/Senior Data Scientist,1,0,,,,,0.12
+[HN] CHUYÊN VIÊN QUẢN LÝ RỦI RO VÀ TUÂN THỦ,1,0,,,,,0.12
+[HN] CHUYÊN VIÊN QUẢN TRỊ CƠ SỞ DỮ LIỆU DBA,1,1,20000000.0,20000000.0,20000000.0,20000000.0,0.12
+[HN] CHUYÊN VIÊN QUẢN TRỊ CƠ SỞ DỮ LIỆU DBA (Senior),1,1,37500000.0,37500000.0,37500000.0,37500000.0,0.12
+"[Hanoi] Principal/Lead Fullstack QA Engineer (Auto, AI)",1,0,,,,,0.12
+[IT 운영 PM 채용 - POSCO DX 베트남법인],1,0,,,,,0.12
+"[Middle, Senior] BackEnd Engineer (Java, Spring Boot)",1,1,38000000.0,38000000.0,38000000.0,38000000.0,0.12
+[RC] Chuyên Viên Cao Cấp Đại Diện Đơn Vị Nghiệp Vụ (BA Biz) - SI - MSB - 3I157,1,0,,,,,0.12
+"[Remote] Mobile Game Developer (Up to $2,000)",1,0,,,,,0.12
+[SIGNING BONUS] BrSE - UPTO 60M,1,0,,,,,0.12
+[Vũng Tàu] AI Full Stack Engineer (Agentic AI Platform),1,0,,,,,0.12

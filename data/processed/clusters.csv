@@ -1,0 +1,7 @@
+﻿cluster,job_count,top_skills,median_salary,salary_count
+0,236,AI; Java; Python; SQL; Testing; Git,32500000.0,66
+1,54,AI; Python; SQL; Machine Learning; Power BI; PyTorch,31250000.0,19
+2,63,Testing; QA; AI; Jira; SQL; AWS,17500000.0,20
+3,56,Business Analyst; AI; QA; Power BI; Product Owner; Testing,19000000.0,23
+4,76,Agile; Scrum; Jira; QA; Business Analyst; Product Owner,32500000.0,27
+5,129,AWS; Azure; Kubernetes; DevOps; AI; Docker,45625000.0,24
